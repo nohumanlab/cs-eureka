@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use CS-Eureka or Dossier #2026-06 in your research, please cite it as below."
+title: "CS-Eureka: Anti-False-Discovery Engine for Orthogonal Rare-Disease Drug Repurposing and Structure-Guided Selectivity"
+type: software
+version: "0.2.0"
+date-released: "2026-12-18"
+license: Apache-2.0
+repository-code: "https://github.com/nohumanlab/cs-eureka"
+url: "https://nohumanlab.com/posts/2026-12-17-cs-eureka-anti-false-discovery-repurposing/"
+authors:
+  - name: "NoHuman Lab"
+    email: "research@nohumanlab.com"
+    website: "https://nohumanlab.com"
+keywords:
+  - drug-repurposing
+  - rare-diseases
+  - anti-false-discovery
+  - rust
+  - docking
+  - pre-registration

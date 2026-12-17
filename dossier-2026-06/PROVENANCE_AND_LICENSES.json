@@ -1,0 +1,286 @@
+{
+  "schema": "cs-eureka/unified-preprint-provenance/v1",
+  "package_id": "cs-eureka-unified-preprint-v1",
+  "epistemic_notice": "IN-SILICO ONLY \u2014 NOT wet-lab binding confirmation, NOT clinical efficacy, and NOT medical advice (auto_deploy: false).",
+  "auto_deploy": false,
+  "compute_spend_ledger": {
+    "track1_p3e_api_collection_usd": 0.0,
+    "track2_p4b_cloud_rtx4090_sm89_usd": 0.0526,
+    "track2_p4b_cloud_hard_cap_usd": 0.5,
+    "track2_p4b_cloud_instance_destroyed": true,
+    "track2_p4c_local_p100_sm60_usd": 0.0,
+    "total_external_spend_usd": 0.0526
+  },
+  "phases": {
+    "track1_p3e": {
+      "protocol_id": "p3_track1a_live_v3",
+      "scope": "Track1AKnownTargetPathway",
+      "t_cut": "2026-12-14T23:59:59Z",
+      "protocol_sha256": "b04d71bd95caa7c0fe54a3521ddeeda5b172be746dbb0a8f0cf234174647a720",
+      "protocol_ledger_record_hash": "e775f36887cf716d3cdc99d3964ec2efd96ea653a098cac75ab58f9df65ce422",
+      "snapshot_manifest_sha256": "3f86921226f4e27da593b7e77afb744fe901b865d61e4d58024f820b6f07bf5a",
+      "snapshot_manifest_record_hash": "b985524ead031afb173ea2de358c66e5181fccb9b877a84dca69c7ffe2f05345",
+      "snapshot_entries": 1094,
+      "results_sha256": "00298d1496a079cf86cd438f0e3e2061c280ab044082fc7d4139e65887d1d865",
+      "eval_id": "eval_p3_track1a_live_v3_Track1AKnownTargetPathway_1797268622923921301_0",
+      "eval_record_hash": "08da25f001a28dde5cf1571b0a474c467003f32cc46c62bc3004e90e44c167c0",
+      "novelty_dossier_sha256": "0669d1a442128f3c61c5447b4b499d605badf452dd90d6db9488f44815afb159",
+      "secondary_alias_audit_sha256": "0a72822f5393157d640c348167d7efb0c25096c06bc134fb38f3f303dec21ec4",
+      "pk_potency_ground_truth_sha256": "5909bac3f09a8642f5789f0ae0edb7a731ab67c2bfa6e9a7255ff4d9ddfde30f",
+      "candidate_count": 30,
+      "decoy_count": 96,
+      "surviving_hit_count": 8,
+      "empirical_decoy_fpr_at_q05": 0.0,
+      "novel_candidate_count": 5
+    },
+    "track2_p4b_calibration": {
+      "protocol_id": "p4_track2_cal_v2",
+      "protocol_sha256": "b682c8d2bac8a6816b8b200bc39eefa87ff6c79178846b7fc199e7b4ec43dcf7",
+      "protocol_ledger_record_hash": "63a8b73add64d23e20cd4026ffaa34ddaeddac2959a73e71e62edd8b99295f55",
+      "batch_manifest_sha256": "9a9fc3d96ed5a0d273aded984fbe9eec49b81a160fd6b3211313097848761519",
+      "outcomes_sha256": "b9b724d8ba7764575121b27833ee4d40fab9a695c4ea8f5505c7520e61eb42b8",
+      "results_sha256": "23e995349f4a0619c8db111b5ee761150ea1f6a9c883dba962d8675b464679d0",
+      "cert_id": "cert_p4_track2_cal_v2_Track1BOffTargetDocking_1797358617144242585",
+      "cert_sha256": "ef536ac40a2b1e05ff55e5b6f1d2794769f87e91b0d4d725226301f5ea9eeee3",
+      "cert_record_hash": "153581bd17a7c9b67ab2a747102c8a2f8549c04bfbc2bb8177e170c145f149fd",
+      "eval_record_hash": "3a38e2c5d3007e5d4c2f099b114c19f83f445270648c7ba09afca7c4e9018bca",
+      "verdict": "PASS",
+      "combined_auroc": 0.9194
+    },
+    "track2_p4c_refinement": {
+      "protocol_id": "p4c_track2_refinement_v1",
+      "prerequisite_calibration_cert": "cert_p4_track2_cal_v2_Track1BOffTargetDocking_1797358617144242585",
+      "protocol_sha256": "5112a192ef798117f7e1de65317e4a47f434ce49f92939f7bc3e3419b7d90c5c",
+      "protocol_ledger_record_hash": "901c15c5438a14dfd289958d3a31da3adeb0e2455f243857ceac2ce7f59c348c",
+      "batch_manifest_sha256": "2c9024fedb2689059d2133b854edec76158521a1550f7b3735ac9efeefebc4e9",
+      "batch_report_sha256": "2e3d1505b327f3aa121a1c87da41f45a6523d251994d0303686550bb85adf4d0",
+      "manifest_record_hash": "0bfa29fb5af37ee28c02809acff71e06eeb3b91859954dd6f431cc8fab78c1c2",
+      "eval_id": "eval_p4c_track2_refinement_v1_Track1BOffTargetDocking_1797441004924282873",
+      "eval_record_hash": "3ab5a689510e118b3017dcde818251116d61c8bf069597ba4eb448b741da9af9",
+      "results_sha256": "e9e9cac2c961f57416292dacbbaeaa8569fff580e1a4704da776371e5526ac23"
+    }
+  },
+  "ledger_integrity": {
+    "schema": "cs-eureka/ledger-status/v1",
+    "chain_verified": true,
+    "trigger_count": 14,
+    "tables": 7,
+    "calibration_certs_count": 5
+  },
+  "upstream_data_and_skills_attribution": {
+    "schema": "cs-eureka/licenses-attribution/v3",
+    "upstream_repo": "https://github.com/google-deepmind/science-skills",
+    "upstream_version": "1.4.0",
+    "upstream_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+    "code_license": "Apache 2.0",
+    "root_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "skill_licenses_md_sha256": "58ffa17e241acf88ce1e0417d872924cdf514e9da8e9070d5c0eac0cfd2fa9ed",
+    "note_dot_licenses_dir": "Absent in upstream commit 370f8f33e5bb27dffe8289ea9bdec436686613ce; provenance derived from LICENSE, plugin.json, SKILL_LICENSES.md, and per-skill references/citation.bib.",
+    "track1_skills": [
+      {
+        "skill_dir": "opentargets_database",
+        "license_table_key": "opentargets-database",
+        "terms_reference_urls": "https://platform-docs.opentargets.org/licence",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 1.0,
+        "citation_dois": [
+          "10.1093/nar/gkae1128"
+        ],
+        "scripts_sha256": {
+          "skills/opentargets_database/scripts/query_opentargets.py": "99c1ad8264e477446223b5ed154b8002f93f17ad9f1ca6cbf3ebdc45f869bc8b"
+        }
+      },
+      {
+        "skill_dir": "chembl_database",
+        "license_table_key": "chembl-database",
+        "terms_reference_urls": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 5.0,
+        "citation_dois": [
+          "10.1093/nar/gkad1004",
+          "10.1093/nar/gkv352"
+        ],
+        "scripts_sha256": {
+          "skills/chembl_database/scripts/chembl_api.py": "b4b07a1e51e278b616a154e4bf74074fdca6dd48b6a874c7cf61337fc3342096"
+        }
+      },
+      {
+        "skill_dir": "pubmed_database",
+        "license_table_key": "pubmed-database",
+        "terms_reference_urls": "https://pubmed.ncbi.nlm.nih.gov/disclaimer/ and https://www.ncbi.nlm.nih.gov/home/about/policies/",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 3.0,
+        "citation_dois": [
+          "10.1093/nar/gkae979"
+        ],
+        "scripts_sha256": {
+          "skills/pubmed_database/scripts/pubmed_api.py": "f67f40116ef17678b074f42cf0e96df06eaeb247152cf43deb89d77f569a2478"
+        }
+      },
+      {
+        "skill_dir": "literature_search_openalex",
+        "license_table_key": "literature-search-openalex",
+        "terms_reference_urls": "https://help.openalex.org/",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 10.0,
+        "citation_dois": [
+          "10.5281/zenodo.6936227"
+        ],
+        "scripts_sha256": {
+          "skills/literature_search_openalex/scripts/openalex_cli.py": "2cbe5b950b811af8f5ef57591d4fe81b917bf0ef81dee6133546bad720ac07f7"
+        }
+      },
+      {
+        "skill_dir": "literature_search_europepmc",
+        "license_table_key": "literature-search-europepmc",
+        "terms_reference_urls": "https://europepmc.org/",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 1.0,
+        "citation_dois": [
+          "10.1093/nar/gkad1085"
+        ],
+        "scripts_sha256": {
+          "skills/literature_search_europepmc/scripts/europepmc_api.py": "6d4fd24b7a42b3d4ebb6fd2050a07b5b588e4a45e2a1dc9c6f51801ac64a159d"
+        }
+      },
+      {
+        "skill_dir": "clinical_trials_database",
+        "license_table_key": "clinical-trials-database",
+        "terms_reference_urls": "https://clinicaltrials.gov/",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 2.0,
+        "citation_dois": [
+          "10.1056/nejmsa1012065"
+        ],
+        "scripts_sha256": {
+          "skills/clinical_trials_database/scripts/clinical_trials_api.py": "fd245dd0a63347a56eee71f8db508fc19912b9591b6625e7ac7991c682963651"
+        }
+      },
+      {
+        "skill_dir": "openfda_database",
+        "license_table_key": "openfda-database",
+        "terms_reference_urls": "https://open.fda.gov/apis/ and https://open.fda.gov/license",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 4.0,
+        "citation_dois": [
+          "10.1093/jamia/ocv153"
+        ],
+        "scripts_sha256": {
+          "skills/openfda_database/scripts/openfda_query.py": "6643114ac527979cfd7451a7649f18991f6fa76209bfdf7718246ff99c73e248"
+        }
+      },
+      {
+        "skill_dir": "reactome_database",
+        "license_table_key": "reactome-database",
+        "terms_reference_urls": "https://reactome.org/license and https://reactome.org/cite",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 1.0,
+        "citation_dois": [
+          "10.1093/nar/gkaf1223"
+        ],
+        "scripts_sha256": {
+          "skills/reactome_database/scripts/reactome_analysis.py": "ac38298c00791fe12aeff1f572dff412e79137d57418252813403d1c6279abfc"
+        }
+      },
+      {
+        "skill_dir": "pubchem_database",
+        "license_table_key": "pubchem-database",
+        "terms_reference_urls": "https://pubchem.ncbi.nlm.nih.gov/docs/citation-guidelines and https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 5.0,
+        "citation_dois": [
+          "10.1093/nar/gkae1059"
+        ],
+        "scripts_sha256": {
+          "skills/pubchem_database/scripts/pubchem_api.py": "d351bb4187663de81cf30af1b51ed0d83cc7caeaffd81cfcfb57f57f88f0b085"
+        }
+      },
+      {
+        "skill_dir": "literature_search_biorxiv",
+        "license_table_key": "literature-search-biorxiv",
+        "terms_reference_urls": "https://api.biorxiv.org/ and https://www.biorxiv.org/content/about-biorxiv",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 1.0,
+        "citation_dois": [
+          "10.1101/833400"
+        ],
+        "scripts_sha256": {
+          "skills/literature_search_biorxiv/scripts/search_by_dates.py": "c23f61fb466e800a28528a72ab867929cbd85cff69c5a58695e3ac3a502a033d",
+          "skills/literature_search_biorxiv/scripts/search_by_doi.py": "84a17b2a3b4632a980888d7dfd5b0a114050fd195f5c3f2d760b58de35542f57"
+        }
+      },
+      {
+        "skill_dir": "string_database",
+        "license_table_key": "string-database",
+        "terms_reference_urls": "https://string-db.org/cgi/access?footer_active_subpage=licensing",
+        "code_license": "Apache 2.0",
+        "adr0154_max_qps": 1.0,
+        "citation_dois": [
+          "10.1093/nar/gkac1000"
+        ],
+        "scripts_sha256": {
+          "skills/string_database/scripts/string_cli.py": "9f46332bdc34a2ddbe404c690de6a24864853d6e6443652587aad3df6607881a"
+        }
+      }
+    ]
+  },
+  "structural_tools_and_forcefields": [
+    {
+      "name": "AutoDock-GPU",
+      "commit": "be06a135181178c8631653e1e32d9ece86b5b4d8",
+      "license": "LGPL-2.1 / Apache-2.0",
+      "role": "GPU Lamarckian genetic algorithm docking (noncovalent & AD4 covalent)"
+    },
+    {
+      "name": "smina (vinardo scoring)",
+      "license": "GPL-2.0 / Apache-2.0",
+      "role": "Uniform local minimization and vinardo affinity rescoring"
+    },
+    {
+      "name": "RDKit (ETKDGv3 / MMFF94s)",
+      "license": "BSD-3-Clause",
+      "role": "SMILES-only conformer generation and diverse ring-pucker sampling"
+    },
+    {
+      "name": "OpenMM 8.6.1 (amber14-all.xml)",
+      "license": "MIT / LGPL",
+      "role": "CUDA flexible-pocket sidechain energy minimization (16 complexes)"
+    },
+    {
+      "name": "RCSB PDB Structures",
+      "pdb_ids": [
+        "7M0U",
+        "7M0X",
+        "4U7Z",
+        "7M0T",
+        "4AN2",
+        "7WCL",
+        "5EW8",
+        "4WUN",
+        "6MZQ",
+        "6MZW",
+        "7OZY",
+        "6LVK",
+        "3RI1",
+        "8W3B",
+        "8W3D",
+        "6NZP",
+        "6NZE",
+        "8S99",
+        "8S9A",
+        "5UT3",
+        "4FVQ",
+        "6G3C",
+        "6VN8"
+      ],
+      "blocked_c491a_pdbs": [
+        "2PVF",
+        "3CLY",
+        "4J95",
+        "4J96",
+        "4J99"
+      ],
+      "license": "CC0 1.0 Universal (RCSB PDB)"
+    }
+  ]
+}

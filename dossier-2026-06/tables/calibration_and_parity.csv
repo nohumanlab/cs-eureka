@@ -1,0 +1,38 @@
+section,record_id,pdb_id,ligand_id,target_family,metric_1_name,metric_1_val,metric_2_name,metric_2_val,metric_3_name,metric_3_val,gate_passed
+p4b_T2-1_redocking_sm89,map2k1_7m0u_binimetinib,7M0U,binimetinib,,heavy_atom_rmsd_A,1.2247,best_binding_energy_kcal,-12.7992,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,map2k1_4u7z_selumetinib,4U7Z,selumetinib,,heavy_atom_rmsd_A,0.8639,best_binding_energy_kcal,-11.638,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,map2k1_7m0t_selumetinib,7M0T,selumetinib,,heavy_atom_rmsd_A,0.859,best_binding_energy_kcal,-11.074,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,map2k1_4an2_cobimetinib,4AN2,cobimetinib,,heavy_atom_rmsd_A,0.8376,best_binding_energy_kcal,-12.7606,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,map2k1_7m0x_pd0325901,7M0X,pd0325901,,heavy_atom_rmsd_A,0.574,best_binding_energy_kcal,-12.6734,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,fgfr1_7wcl_pemigatinib,7WCL,pemigatinib,,heavy_atom_rmsd_A,0.474,best_binding_energy_kcal,-11.0877,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,fgfr1_5ew8_erdafitinib,5EW8,erdafitinib,,heavy_atom_rmsd_A,0.8885,best_binding_energy_kcal,-10.4199,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,fgfr1_4wun_azd4547,4WUN,azd4547,,heavy_atom_rmsd_A,0.6883,best_binding_energy_kcal,-12.105,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,fgfr1_6mzq_futibatinib_rev,6MZQ,futibatinib,,heavy_atom_rmsd_A,0.8125,best_binding_energy_kcal,-10.2339,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,fgfr2_8w3d_futibatinib_cov,8W3D,futibatinib,,heavy_atom_rmsd_A,0.6989,best_binding_energy_kcal,-14.78,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,fgfr2_8w3b_futibatinib_cov,8W3B,futibatinib,,heavy_atom_rmsd_A,0.528,best_binding_energy_kcal,-14.12,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,fgfr1_6mzw_futibatinib_cov,6MZW,futibatinib,,heavy_atom_rmsd_A,0.9654,best_binding_energy_kcal,-11.92,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,tyk2_6nzp_deucravacitinib,6NZP,deucravacitinib,,heavy_atom_rmsd_A,0.9146,best_binding_energy_kcal,-10.4784,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,tyk2_8s9a_tak279,8S9A,tak279,,heavy_atom_rmsd_A,0.9419,best_binding_energy_kcal,-9.9551,cofactors_ok,True,True
+p4b_T2-1_redocking_sm89,tyk2_6nze_l8y,6NZE,l8y,,heavy_atom_rmsd_A,0.992,best_binding_energy_kcal,-11.2003,cofactors_ok,True,True
+p4b_T2-2_decoy_auroc_sm89,t2_2_MAP2K1,,4act_30dec,MAP2K1,auroc,0.975,ef5_pct,8.5,p_perm,0.0003,True
+p4b_T2-2_decoy_auroc_sm89,t2_2_FGFR2_FGFR1_NEUTRAL,,2act_30dec,FGFR2_FGFR1_NEUTRAL,auroc,0.9333,ef5_pct,8.0,p_perm,0.0178,True
+p4b_T2-2_decoy_auroc_sm89,t2_2_FGFR2_FGFR1_CATION,,3act_30dec,FGFR2_FGFR1_CATION,auroc,0.9333,ef5_pct,5.5,p_perm,0.0043,True
+p4b_T2-2_decoy_auroc_sm89,t2_2_TYK2_JH2,,3act_30dec,TYK2_JH2,auroc,0.8444,ef5_pct,11.0,p_perm,0.0262,True
+p4b_T2-2_decoy_auroc_sm89,t2_2_COMBINED,,12act_120dec,COMBINED,auroc,0.9194,ef5_pct,7.8571,p_perm,0.0001,True
+p4b_T2-3_geometry_cofactor_sm89,futibatinib_8w3d_cys491,8W3D,,,measured_dist_A,1.8281,cofactors_ok,True,,,True
+p4b_T2-3_geometry_cofactor_sm89,futibatinib_8w3b_cys491,8W3B,,,measured_dist_A,1.8287,cofactors_ok,True,,,True
+p4b_T2-3_geometry_cofactor_sm89,futibatinib_6mzw_cys488,6MZW,,,measured_dist_A,1.8274,cofactors_ok,True,,,True
+p4b_T2-3_geometry_cofactor_sm89,futibatinib_7ozy_wt_cys491,7OZY,,,measured_dist_A,1.829,cofactors_ok,True,,,True
+p4b_T2-3_geometry_cofactor_sm89,futibatinib_6lvk_wt_cys491,6LVK,,,measured_dist_A,1.8275,cofactors_ok,True,,,True
+p4b_T2-3_geometry_cofactor_sm89,futibatinib_6mzq_prereactive,6MZQ,,,measured_dist_A,2.6777,cofactors_ok,True,,,True
+p4b_T2-3_geometry_cofactor_sm89,binimetinib_7m0u_mg_anp,7M0U,,,measured_dist_A,2.7748,cofactors_ok,True,,,True
+p4b_T2-4_selectivity_sm89,t2_4_6NZP_vs_4FVQ,6NZP vs 4FVQ,deucravacitinib,TYK2_JH2_vs_JAK2,on_target_kcal,-10.4784,counter_kcal,-8.3793,ddG_kcal,2.0991,True
+p4b_T2-4_selectivity_sm89,t2_4_6NZP_vs_5UT3,6NZP vs 5UT3,deucravacitinib,TYK2_JH2_vs_JAK2,on_target_kcal,-10.4784,counter_kcal,-8.07,ddG_kcal,2.4084,True
+p4b_T2-4_selectivity_sm89,t2_4_6NZP_vs_6VN8,6NZP vs 6VN8,deucravacitinib,TYK2_JH2_vs_JAK2,on_target_kcal,-10.4784,counter_kcal,-6.7709,ddG_kcal,3.7075,True
+p4c_sm60_vs_sm89_parity,parity_7M0U_binimetinib,7M0U,binimetinib,noncovalent,sm60_kcal,-12.7987,sm89_kcal,-12.7992,sm60_rmsd_A,1.2247,True
+p4c_sm60_vs_sm89_parity,parity_7WCL_pemigatinib,7WCL,pemigatinib,noncovalent,sm60_kcal,-11.3495,sm89_kcal,-11.0877,sm60_rmsd_A,0.4463,True
+p4c_sm60_vs_sm89_parity,parity_5EW8_erdafitinib,5EW8,erdafitinib,noncovalent,sm60_kcal,-10.3482,sm89_kcal,-10.4199,sm60_rmsd_A,1.5905,True
+p4c_sm60_vs_sm89_parity,parity_6MZQ_futibatinib,6MZQ,futibatinib,noncovalent,sm60_kcal,-10.1561,sm89_kcal,-10.2339,sm60_rmsd_A,0.9082,True
+p4c_sm60_vs_sm89_parity,parity_8W3B_futibatinib_cov,8W3B,futibatinib_cov,covalent,sm60_kcal,-14.42,sm89_kcal,-14.12,sm60_rmsd_A,0.9549,True
+p4c_sm60_vs_sm89_parity,parity_6NZP_deucravacitinib,6NZP,deucravacitinib,noncovalent,sm60_kcal,-10.4767,sm89_kcal,-10.4784,sm60_rmsd_A,0.9147,True
+p4c_sm60_vs_sm89_parity,parity_8S9A_tak279,8S9A,tak279,noncovalent,sm60_kcal,-9.9553,sm89_kcal,-9.9551,sm60_rmsd_A,0.9422,True

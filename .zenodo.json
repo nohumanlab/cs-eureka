@@ -1,0 +1,34 @@
+{
+  "title": "CS-Eureka: Anti-False-Discovery Engine for Orthogonal Rare-Disease Drug Repurposing and Structure-Guided Selectivity (Dossier #2026-06)",
+  "version": "0.2.0",
+  "upload_type": "software",
+  "description": "Pure-Rust 5-gate anti-false-discovery scientific harness, immutable hash-chained SQLite epistemic ledger (eureka.db), coupled bipartite permutation null model with exact IEEE-754 Benjamini-Hochberg FDR, and CUDA AutoDock-GPU Track 2 verification scheduler. Companion code and Dossier #2026-06 unified preprint package. IN-SILICO ONLY.",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "NoHuman Lab",
+      "affiliation": "NoHuman Lab"
+    }
+  ],
+  "keywords": [
+    "drug-repurposing",
+    "rare-diseases",
+    "anti-false-discovery",
+    "rust",
+    "docking",
+    "pre-registration"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nohumanlab/cs-eureka",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nohumanlab.com/posts/2026-12-17-cs-eureka-anti-false-discovery-repurposing/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open"
+}

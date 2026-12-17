@@ -1,0 +1,23 @@
+CS-Eureka (NoHuman Lab)
+Copyright 2026 NoHuman Lab <research@nohumanlab.com>
+
+This product includes or interfaces with third-party open-source software,
+scientific skill adapters, and public biomedical databases:
+
+1. google-deepmind/science-skills (commit 370f8f33e5bb27dffe8289ea9bdec436686613ce, v1.4.0)
+   Licensed under the Apache License, Version 2.0.
+   Used via the read-only transport adapter (`adapters/science_skills_bridge.py`).
+
+2. Public Biomedical & Structural Data Sources (accessed subject to upstream terms):
+   - Open Targets Platform (https://platform.opentargets.org/)
+   - ChEMBL (EMBL-EBI, https://www.ebi.ac.uk/chembl/)
+   - RCSB Protein Data Bank (https://www.rcsb.org/)
+   - openFDA (U.S. Food and Drug Administration, https://open.fda.gov/)
+   - STRING Protein-Protein Interaction Networks (https://string-db.org/)
+   - Reactome Pathway Database (https://reactome.org/)
+
+3. Computational Chemistry & Molecular Mechanics Engines:
+   - AutoDock-GPU (Lagrangian / Scripps Research, LGPL-2.1 / Apache-2.0)
+   - smina (fork of AutoDock Vina, Apache-2.0 / GPL-2.0)
+   - OpenMM (SimTK / Stanford University, MIT / LGPL)
+   - RDKit (BSD-3-Clause)

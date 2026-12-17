@@ -1,0 +1,26 @@
+[package]
+name = "cs-eureka-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "CLI binary (`cs-eureka`) for the Anti-False-Discovery Scientific Harness"
+
+[[bin]]
+name = "cs-eureka"
+path = "src/main.rs"
+
+[dependencies]
+cs-eureka-core = { path = "../cs-eureka-core" }
+cs-eureka-policy.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
+
+
+[lints]
+workspace = true

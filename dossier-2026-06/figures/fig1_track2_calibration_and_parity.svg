@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="620" viewBox="0 0 1680 620">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  .title { font-family: "DejaVu Sans", sans-serif; font-size: 19px; font-weight: 700; fill: #0f172a; }
+  .subtitle { font-family: "DejaVu Sans", sans-serif; font-size: 12.5px; fill: #475569; }
+  .panel-hdr { font-family: "DejaVu Sans", sans-serif; font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+  .ax-lbl { font-family: "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 600; fill: #334155; }
+  .tick { font-family: "DejaVu Sans", sans-serif; font-size: 11px; fill: #475569; }
+  .lbl { font-family: "DejaVu Sans", sans-serif; font-size: 10.5px; fill: #1e293b; }
+  .mono { font-family: "DejaVu Sans Mono", monospace; font-size: 10px; fill: #334155; }
+  .badge { font-family: "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #991b1b; }
+</style>
+<text x="32" y="34" class="title">Figure 1. Track 2 Structural Calibration (p4b) and Cross-Architecture GPU Parity (p4c)</text>
+<text x="32" y="54" class="subtitle">Fail-closed calibration on RTX 4090 (sm_89) and cross-architecture validation on local Tesla P100 (sm_60) using uniform vinardo minimization and AD4 covalent scoring.</text>
+<rect x="1450" y="18" width="198" height="26" rx="5" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+<text x="1549" y="35" text-anchor="middle" class="badge">IN-SILICO ONLY (PASS)</text>
+<rect x="26" y="76" width="510" height="516" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="42" y="99" class="panel-hdr">A. T2-2 Matched-Decoy ROC (12 Actives vs 120 Decoys)</text>
+<rect x="82" y="118" width="415" height="395" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="82.0" y1="118" x2="82.0" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="82" y1="513.0" x2="497" y2="513.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="82.0" y="529" text-anchor="middle" class="tick">0.00</text>
+<text x="74" y="517.0" text-anchor="end" class="tick">0.00</text>
+<line x1="185.8" y1="118" x2="185.8" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="82" y1="414.2" x2="497" y2="414.2" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="185.8" y="529" text-anchor="middle" class="tick">0.25</text>
+<text x="74" y="418.2" text-anchor="end" class="tick">0.25</text>
+<line x1="289.5" y1="118" x2="289.5" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="82" y1="315.5" x2="497" y2="315.5" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="289.5" y="529" text-anchor="middle" class="tick">0.50</text>
+<text x="74" y="319.5" text-anchor="end" class="tick">0.50</text>
+<line x1="393.2" y1="118" x2="393.2" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="82" y1="216.8" x2="497" y2="216.8" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="393.2" y="529" text-anchor="middle" class="tick">0.75</text>
+<text x="74" y="220.8" text-anchor="end" class="tick">0.75</text>
+<line x1="497.0" y1="118" x2="497.0" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="82" y1="118.0" x2="497" y2="118.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="497.0" y="529" text-anchor="middle" class="tick">1.00</text>
+<text x="74" y="122.0" text-anchor="end" class="tick">1.00</text>
+<line x1="82" y1="513" x2="497" y2="118" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,4"/>
+<polyline points="82.0,513.0 82.0,513.0 82.0,480.1 82.0,480.1 82.0,447.2 85.5,447.2 85.5,447.2 85.5,447.2 85.5,414.2 85.5,414.2 85.5,381.3 85.5,381.3 85.5,348.4 88.9,348.4 88.9,348.4 88.9,348.4 88.9,315.5 92.4,315.5 92.4,315.5 92.4,315.5 92.4,282.6 95.8,282.6 95.8,282.6 95.8,282.6 95.8,249.7 99.3,249.7 99.3,249.7 102.8,249.7 102.8,249.7 102.8,249.7 102.8,216.8 106.2,216.8 106.2,216.8 109.7,216.8 109.7,216.8 113.1,216.8 113.1,216.8 116.6,216.8 116.6,216.8 120.0,216.8 120.0,216.8 123.5,216.8 123.5,216.8 127.0,216.8 127.0,216.8 130.4,216.8 130.4,216.8 133.9,216.8 133.9,216.8 137.3,216.8 137.3,216.8 137.3,216.8 137.3,183.8 140.8,183.8 140.8,183.8 144.2,183.8 144.2,183.8 147.7,183.8 147.7,183.8 151.2,183.8 151.2,183.8 154.6,183.8 154.6,183.8 158.1,183.8 158.1,183.8 161.5,183.8 161.5,183.8 165.0,183.8 165.0,183.8 168.5,183.8 168.5,183.8 171.9,183.8 171.9,183.8 175.4,183.8 175.4,183.8 178.8,183.8 178.8,183.8 182.3,183.8 182.3,183.8 185.8,183.8 185.8,183.8 189.2,183.8 189.2,183.8 192.7,183.8 192.7,183.8 196.1,183.8 196.1,183.8 199.6,183.8 199.6,183.8 203.0,183.8 203.0,183.8 206.5,183.8 206.5,183.8 210.0,183.8 210.0,183.8 213.4,183.8 213.4,183.8 216.9,183.8 216.9,183.8 220.3,183.8 220.3,183.8 223.8,183.8 223.8,183.8 223.8,183.8 223.8,150.9 223.8,150.9 223.8,118.0 227.2,118.0 227.2,118.0 230.7,118.0 230.7,118.0 234.2,118.0 234.2,118.0 237.6,118.0 237.6,118.0 241.1,118.0 241.1,118.0 244.5,118.0 244.5,118.0 248.0,118.0 248.0,118.0 251.5,118.0 251.5,118.0 254.9,118.0 254.9,118.0 258.4,118.0 258.4,118.0 261.8,118.0 261.8,118.0 265.3,118.0 265.3,118.0 268.8,118.0 268.8,118.0 272.2,118.0 272.2,118.0 275.7,118.0 275.7,118.0 279.1,118.0 279.1,118.0 282.6,118.0 282.6,118.0 286.0,118.0 286.0,118.0 289.5,118.0 289.5,118.0 293.0,118.0 293.0,118.0 296.4,118.0 296.4,118.0 299.9,118.0 299.9,118.0 303.3,118.0 303.3,118.0 306.8,118.0 306.8,118.0 310.2,118.0 310.2,118.0 313.7,118.0 313.7,118.0 317.2,118.0 317.2,118.0 320.6,118.0 320.6,118.0 324.1,118.0 324.1,118.0 327.5,118.0 327.5,118.0 331.0,118.0 331.0,118.0 334.5,118.0 334.5,118.0 337.9,118.0 337.9,118.0 341.4,118.0 341.4,118.0 344.8,118.0 344.8,118.0 348.3,118.0 348.3,118.0 351.8,118.0 351.8,118.0 355.2,118.0 355.2,118.0 358.7,118.0 358.7,118.0 362.1,118.0 362.1,118.0 365.6,118.0 365.6,118.0 369.0,118.0 369.0,118.0 372.5,118.0 372.5,118.0 376.0,118.0 376.0,118.0 379.4,118.0 379.4,118.0 382.9,118.0 382.9,118.0 386.3,118.0 386.3,118.0 389.8,118.0 389.8,118.0 393.2,118.0 393.2,118.0 396.7,118.0 396.7,118.0 400.2,118.0 400.2,118.0 403.6,118.0 403.6,118.0 407.1,118.0 407.1,118.0 410.5,118.0 410.5,118.0 414.0,118.0 414.0,118.0 417.5,118.0 417.5,118.0 420.9,118.0 420.9,118.0 424.4,118.0 424.4,118.0 427.8,118.0 427.8,118.0 431.3,118.0 431.3,118.0 434.8,118.0 434.8,118.0 438.2,118.0 438.2,118.0 441.7,118.0 441.7,118.0 445.1,118.0 445.1,118.0 448.6,118.0 448.6,118.0 452.0,118.0 452.0,118.0 455.5,118.0 455.5,118.0 459.0,118.0 459.0,118.0 462.4,118.0 462.4,118.0 465.9,118.0 465.9,118.0 469.3,118.0 469.3,118.0 472.8,118.0 472.8,118.0 476.2,118.0 476.2,118.0 479.7,118.0 479.7,118.0 483.2,118.0 483.2,118.0 486.6,118.0 486.6,118.0 490.1,118.0 490.1,118.0 493.5,118.0 493.5,118.0 497.0,118.0 497.0,118.0" fill="none" stroke="#0f172a" stroke-width="2.8"/>
+<polyline points="82.0,513.0 82.0,513.0 82.0,414.2 82.0,414.2 82.0,315.5 95.8,315.5 95.8,315.5 95.8,315.5 95.8,216.8 109.7,216.8 109.7,216.8 109.7,216.8 109.7,118.0 123.5,118.0 123.5,118.0 137.3,118.0 137.3,118.0 151.2,118.0 151.2,118.0 165.0,118.0 165.0,118.0 178.8,118.0 178.8,118.0 192.7,118.0 192.7,118.0 206.5,118.0 206.5,118.0 220.3,118.0 220.3,118.0 234.2,118.0 234.2,118.0 248.0,118.0 248.0,118.0 261.8,118.0 261.8,118.0 275.7,118.0 275.7,118.0 289.5,118.0 289.5,118.0 303.3,118.0 303.3,118.0 317.2,118.0 317.2,118.0 331.0,118.0 331.0,118.0 344.8,118.0 344.8,118.0 358.7,118.0 358.7,118.0 372.5,118.0 372.5,118.0 386.3,118.0 386.3,118.0 400.2,118.0 400.2,118.0 414.0,118.0 414.0,118.0 427.8,118.0 427.8,118.0 441.7,118.0 441.7,118.0 455.5,118.0 455.5,118.0 469.3,118.0 469.3,118.0 483.2,118.0 483.2,118.0 497.0,118.0 497.0,118.0" fill="none" stroke="#0072B2" stroke-width="2.0"/>
+<polyline points="82.0,513.0 82.0,513.0 82.0,315.5 95.8,315.5 95.8,315.5 109.7,315.5 109.7,315.5 123.5,315.5 123.5,315.5 137.3,315.5 137.3,315.5 137.3,315.5 137.3,118.0 151.2,118.0 151.2,118.0 165.0,118.0 165.0,118.0 178.8,118.0 178.8,118.0 192.7,118.0 192.7,118.0 206.5,118.0 206.5,118.0 220.3,118.0 220.3,118.0 234.2,118.0 234.2,118.0 248.0,118.0 248.0,118.0 261.8,118.0 261.8,118.0 275.7,118.0 275.7,118.0 289.5,118.0 289.5,118.0 303.3,118.0 303.3,118.0 317.2,118.0 317.2,118.0 331.0,118.0 331.0,118.0 344.8,118.0 344.8,118.0 358.7,118.0 358.7,118.0 372.5,118.0 372.5,118.0 386.3,118.0 386.3,118.0 400.2,118.0 400.2,118.0 414.0,118.0 414.0,118.0 427.8,118.0 427.8,118.0 441.7,118.0 441.7,118.0 455.5,118.0 455.5,118.0 469.3,118.0 469.3,118.0 483.2,118.0 483.2,118.0 497.0,118.0 497.0,118.0" fill="none" stroke="#009E73" stroke-width="2.0" stroke-dasharray="6,3"/>
+<polyline points="82.0,513.0 95.8,513.0 95.8,513.0 95.8,513.0 95.8,381.3 95.8,381.3 95.8,249.7 109.7,249.7 109.7,249.7 123.5,249.7 123.5,249.7 137.3,249.7 137.3,249.7 137.3,249.7 137.3,118.0 151.2,118.0 151.2,118.0 165.0,118.0 165.0,118.0 178.8,118.0 178.8,118.0 192.7,118.0 192.7,118.0 206.5,118.0 206.5,118.0 220.3,118.0 220.3,118.0 234.2,118.0 234.2,118.0 248.0,118.0 248.0,118.0 261.8,118.0 261.8,118.0 275.7,118.0 275.7,118.0 289.5,118.0 289.5,118.0 303.3,118.0 303.3,118.0 317.2,118.0 317.2,118.0 331.0,118.0 331.0,118.0 344.8,118.0 344.8,118.0 358.7,118.0 358.7,118.0 372.5,118.0 372.5,118.0 386.3,118.0 386.3,118.0 400.2,118.0 400.2,118.0 414.0,118.0 414.0,118.0 427.8,118.0 427.8,118.0 441.7,118.0 441.7,118.0 455.5,118.0 455.5,118.0 469.3,118.0 469.3,118.0 483.2,118.0 483.2,118.0 497.0,118.0 497.0,118.0" fill="none" stroke="#D55E00" stroke-width="2.0" stroke-dasharray="2,2"/>
+<polyline points="82.0,513.0 82.0,513.0 82.0,381.3 82.0,381.3 82.0,249.7 95.8,249.7 95.8,249.7 109.7,249.7 109.7,249.7 123.5,249.7 123.5,249.7 137.3,249.7 137.3,249.7 151.2,249.7 151.2,249.7 165.0,249.7 165.0,249.7 178.8,249.7 178.8,249.7 192.7,249.7 192.7,249.7 206.5,249.7 206.5,249.7 220.3,249.7 220.3,249.7 234.2,249.7 234.2,249.7 248.0,249.7 248.0,249.7 261.8,249.7 261.8,249.7 275.7,249.7 275.7,249.7 275.7,249.7 275.7,118.0 289.5,118.0 289.5,118.0 303.3,118.0 303.3,118.0 317.2,118.0 317.2,118.0 331.0,118.0 331.0,118.0 344.8,118.0 344.8,118.0 358.7,118.0 358.7,118.0 372.5,118.0 372.5,118.0 386.3,118.0 386.3,118.0 400.2,118.0 400.2,118.0 414.0,118.0 414.0,118.0 427.8,118.0 427.8,118.0 441.7,118.0 441.7,118.0 455.5,118.0 455.5,118.0 469.3,118.0 469.3,118.0 483.2,118.0 483.2,118.0 497.0,118.0 497.0,118.0" fill="none" stroke="#CC79A7" stroke-width="2.0"/>
+<rect x="214" y="353" width="272" height="148" rx="5" fill="#ffffff" fill-opacity="0.94" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="224" y1="369" x2="248" y2="369" stroke="#0f172a" stroke-width="2.8"/>
+<text x="256" y="373" class="lbl">Combined (AUROC = 0.9194)</text>
+<line x1="224" y1="390" x2="248" y2="390" stroke="#0072B2" stroke-width="2.0"/>
+<text x="256" y="394" class="lbl">MAP2K1 (AUROC = 0.9750)</text>
+<line x1="224" y1="411" x2="248" y2="411" stroke="#009E73" stroke-width="2.0" stroke-dasharray="6,3"/>
+<text x="256" y="415" class="lbl">FGFR2/1 Neutral (AUROC = 0.9333)</text>
+<line x1="224" y1="432" x2="248" y2="432" stroke="#D55E00" stroke-width="2.0" stroke-dasharray="2,2"/>
+<text x="256" y="436" class="lbl">FGFR2/1 Cation (AUROC = 0.9333)</text>
+<line x1="224" y1="453" x2="248" y2="453" stroke="#CC79A7" stroke-width="2.0"/>
+<text x="256" y="457" class="lbl">TYK2 JH2 (AUROC = 0.8444)</text>
+<text x="224" y="485" class="mono">EF5% = 7.86 | EF10% = 6.29 | p = 0.0001</text>
+<text x="289.5" y="551" text-anchor="middle" class="ax-lbl">False Positive Rate (Matched Decoys, n=30/panel)</text>
+<text x="42" y="315.5" text-anchor="middle" transform="rotate(-90 42 315.5)" class="ax-lbl">True Positive Rate (Actives)</text>
+<rect x="554" y="76" width="548" height="516" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="570" y="99" class="panel-hdr">B. T2-1 Co-Crystal Re-Docking RMSD (15/15 PASS)</text>
+<rect x="695" y="118" width="385" height="395" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="695.0" y1="118" x2="695.0" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="695.0" y="529" text-anchor="middle" class="tick">0.0</text>
+<line x1="782.5" y1="118" x2="782.5" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="782.5" y="529" text-anchor="middle" class="tick">0.5</text>
+<line x1="870.0" y1="118" x2="870.0" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="870.0" y="529" text-anchor="middle" class="tick">1.0</text>
+<line x1="957.5" y1="118" x2="957.5" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="957.5" y="529" text-anchor="middle" class="tick">1.5</text>
+<line x1="1045.0" y1="118" x2="1045.0" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="1045.0" y="529" text-anchor="middle" class="tick">2.0</text>
+<line x1="1045.0" y1="118" x2="1045.0" y2="513" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6,3"/>
+<text x="1041.0" y="133" text-anchor="end" class="badge">2.0 A Gate</text>
+<text x="687" y="134.7" text-anchor="end" class="mono">7M0U binimetinib</text>
+<rect x="695" y="122.0" width="214.3" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="914.3" y="134.7" class="mono">1.2247 A</text>
+<text x="687" y="161.0" text-anchor="end" class="mono">6NZE l8y</text>
+<rect x="695" y="148.3" width="173.6" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="873.6" y="161.0" class="mono">0.9920 A</text>
+<text x="687" y="187.3" text-anchor="end" class="mono">6MZW futibatinib</text>
+<rect x="695" y="174.7" width="168.9" height="18.3" rx="2" fill="#009E73" fill-opacity="0.86"/>
+<text x="868.9" y="187.3" class="mono">0.9654 A</text>
+<text x="687" y="213.7" text-anchor="end" class="mono">8S9A tak279</text>
+<rect x="695" y="201.0" width="164.8" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="864.8" y="213.7" class="mono">0.9419 A</text>
+<text x="687" y="240.0" text-anchor="end" class="mono">6NZP deucravacitinib</text>
+<rect x="695" y="227.3" width="160.1" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="860.1" y="240.0" class="mono">0.9146 A</text>
+<text x="687" y="266.3" text-anchor="end" class="mono">5EW8 erdafitinib</text>
+<rect x="695" y="253.7" width="155.5" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="855.5" y="266.3" class="mono">0.8885 A</text>
+<text x="687" y="292.7" text-anchor="end" class="mono">4U7Z selumetinib</text>
+<rect x="695" y="280.0" width="151.2" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="851.2" y="292.7" class="mono">0.8639 A</text>
+<text x="687" y="319.0" text-anchor="end" class="mono">7M0T selumetinib</text>
+<rect x="695" y="306.3" width="150.3" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="850.3" y="319.0" class="mono">0.8590 A</text>
+<text x="687" y="345.3" text-anchor="end" class="mono">4AN2 cobimetinib</text>
+<rect x="695" y="332.7" width="146.6" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="846.6" y="345.3" class="mono">0.8376 A</text>
+<text x="687" y="371.7" text-anchor="end" class="mono">6MZQ futibatinib</text>
+<rect x="695" y="359.0" width="142.2" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="842.2" y="371.7" class="mono">0.8125 A</text>
+<text x="687" y="398.0" text-anchor="end" class="mono">8W3D futibatinib</text>
+<rect x="695" y="385.3" width="122.3" height="18.3" rx="2" fill="#009E73" fill-opacity="0.86"/>
+<text x="822.3" y="398.0" class="mono">0.6989 A</text>
+<text x="687" y="424.3" text-anchor="end" class="mono">4WUN azd4547</text>
+<rect x="695" y="411.7" width="120.5" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="820.5" y="424.3" class="mono">0.6883 A</text>
+<text x="687" y="450.7" text-anchor="end" class="mono">7M0X pd0325901</text>
+<rect x="695" y="438.0" width="100.4" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="800.5" y="450.7" class="mono">0.5740 A</text>
+<text x="687" y="477.0" text-anchor="end" class="mono">8W3B futibatinib</text>
+<rect x="695" y="464.3" width="92.4" height="18.3" rx="2" fill="#009E73" fill-opacity="0.86"/>
+<text x="792.4" y="477.0" class="mono">0.5280 A</text>
+<text x="687" y="503.3" text-anchor="end" class="mono">7WCL pemigatinib</text>
+<rect x="695" y="490.7" width="82.9" height="18.3" rx="2" fill="#0072B2" fill-opacity="0.86"/>
+<text x="783.0" y="503.3" class="mono">0.4740 A</text>
+<text x="887.5" y="551" text-anchor="middle" class="ax-lbl">Heavy-Atom RMSD vs Crystal Pose (Angstrom)</text>
+<rect x="705" y="563" width="12" height="10" fill="#0072B2" fill-opacity="0.86"/>
+<text x="722" y="572" class="lbl">Noncovalent / Pre-reactive (12/12)</text>
+<rect x="920" y="563" width="12" height="10" fill="#009E73" fill-opacity="0.86"/>
+<text x="937" y="572" class="lbl">Covalent AD4 (3/3)</text>
+<rect x="1120" y="76" width="534" height="516" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1136" y="99" class="panel-hdr">C. Cross-GPU Parity: P100 (sm_60) vs RTX 4090 (sm_89)</text>
+<rect x="1200" y="118" width="428" height="395" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="1214.3" y1="118" x2="1214.3" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="1200" y1="499.8" x2="1628" y2="499.8" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="1214.3" y="529" text-anchor="middle" class="tick">-15</text>
+<text x="1192" y="503.8" text-anchor="end" class="tick">-15</text>
+<line x1="1285.6" y1="118" x2="1285.6" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="1200" y1="434.0" x2="1628" y2="434.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="1285.6" y="529" text-anchor="middle" class="tick">-14</text>
+<text x="1192" y="438.0" text-anchor="end" class="tick">-14</text>
+<line x1="1356.9" y1="118" x2="1356.9" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="1200" y1="368.2" x2="1628" y2="368.2" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="1356.9" y="529" text-anchor="middle" class="tick">-13</text>
+<text x="1192" y="372.2" text-anchor="end" class="tick">-13</text>
+<line x1="1428.3" y1="118" x2="1428.3" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="1200" y1="302.3" x2="1628" y2="302.3" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="1428.3" y="529" text-anchor="middle" class="tick">-12</text>
+<text x="1192" y="306.3" text-anchor="end" class="tick">-12</text>
+<line x1="1499.6" y1="118" x2="1499.6" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="1200" y1="236.5" x2="1628" y2="236.5" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="1499.6" y="529" text-anchor="middle" class="tick">-11</text>
+<text x="1192" y="240.5" text-anchor="end" class="tick">-11</text>
+<line x1="1570.9" y1="118" x2="1570.9" y2="513" stroke="#e2e8f0" stroke-width="0.8"/>
+<line x1="1200" y1="170.7" x2="1628" y2="170.7" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="1570.9" y="529" text-anchor="middle" class="tick">-10</text>
+<text x="1192" y="174.7" text-anchor="end" class="tick">-10</text>
+<line x1="1200" y1="513" x2="1628" y2="118" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="1371.3" cy="354.9" r="6" fill="#0072B2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1381.3" y="366.9" text-anchor="start" class="lbl">7M0U binimetinib (1.22 A)</text>
+<circle cx="1493.3" cy="259.5" r="6" fill="#0072B2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1503.3" y="264.5" text-anchor="start" class="lbl">7WCL pemigatinib (0.45 A)</text>
+<circle cx="1541.0" cy="193.6" r="6" fill="#0072B2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1529.0" y="211.6" text-anchor="end" class="lbl">5EW8 erdafitinib (1.59 A)</text>
+<circle cx="1554.2" cy="180.9" r="6" fill="#0072B2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1542.2" y="170.9" text-anchor="end" class="lbl">6MZQ futibatinib (0.91 A)</text>
+<circle cx="1277.0" cy="461.7" r="6" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1287.0" y="453.7" text-anchor="start" class="lbl">8W3B futibatinib_cov (0.95 A)</text>
+<circle cx="1536.8" cy="202.0" r="6" fill="#0072B2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1524.8" y="194.0" text-anchor="end" class="lbl">6NZP deucravacitinib (0.91 A)</text>
+<circle cx="1574.1" cy="167.7" r="6" fill="#0072B2" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1562.1" y="155.7" text-anchor="end" class="lbl">8S9A tak279 (0.94 A)</text>
+<rect x="1336" y="457" width="282" height="46" rx="4" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1344" y="476" class="mono">7/7 PASS (max RMSD = 1.5905 A &lt;= 2.0 A)</text>
+<text x="1344" y="493" class="mono">Max |Delta E| = 0.3000 kcal/mol (8W3B cov)</text>
+<text x="1414.0" y="551" text-anchor="middle" class="ax-lbl">p4b RTX 4090 (sm_89) Affinity (kcal/mol)</text>
+<text x="1152" y="315.5" text-anchor="middle" transform="rotate(-90 1152 315.5)" class="ax-lbl">p4c Tesla P100 (sm_60) Affinity (kcal/mol)</text>
+</svg>

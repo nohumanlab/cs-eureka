@@ -1,0 +1,17 @@
+pdb_id,ligand_id,forcefield,platform,openmm_version,n_flexible_pocket_residues,n_flexible_pocket_atoms,n_total_system_particles,openmm_e_initial_kj_mol,openmm_e_relaxed_kj_mol,openmm_delta_e_kj_mol,pocket_heavy_atom_rmsd_angstrom,ligand_rmsd_post_openmm_angstrom,vinardo_pre_openmm_kcal,vinardo_post_openmm_kcal,vinardo_delta_post_minus_pre_kcal,pocket_polar_contacts_le_3_5a_pre,pocket_polar_contacts_le_3_5a_post,extra_geom_note,epistemic_label
+7OZY,pemigatinib,amber14-all.xml,CUDA,8.6.1,27,430,4509,-19129.1725,-20514.0077,-1384.8352,0.4887,0.4821,-9.0779,-9.8079,-0.73,3,4,,IN-SILICO ONLY
+8W3B,pemigatinib,amber14-all.xml,CUDA,8.6.1,25,365,4530,-20219.7303,-20899.8821,-680.1518,0.3566,0.0879,-8.6335,-9.197,-0.5635,3,3,,IN-SILICO ONLY
+3RI1,pemigatinib,amber14-all.xml,CUDA,8.6.1,30,466,4618,-20055.4914,-21322.2924,-1266.8011,0.3801,1.2478,-8.7559,-9.3315,-0.5756,4,3,,IN-SILICO ONLY
+7OZY,futibatinib,amber14-all.xml,CUDA,8.6.1,28,417,4506,-19578.4652,-20371.6532,-793.188,0.4001,0.4446,-9.9969,-10.0562,-0.0593,4,3,cys491_sg_cbeta_post=14.0686A,IN-SILICO ONLY
+8W3B,futibatinib,amber14-all.xml,CUDA,8.6.1,31,465,4527,-20204.7473,-20764.1808,-559.4336,0.2306,0.1331,-14.0263,-13.3927,0.6336,4,4,cys491_sg_cbeta_post=4.6268A,IN-SILICO ONLY
+7OZY,erdafitinib,amber14-all.xml,CUDA,8.6.1,30,432,4508,-19554.432,-20756.1531,-1201.7211,0.4887,0.3777,-9.052,-9.1541,-0.1021,4,4,,IN-SILICO ONLY
+8W3B,erdafitinib,amber14-all.xml,CUDA,8.6.1,29,437,4529,-20508.6569,-21221.0764,-712.4196,0.3431,0.2825,-10.2441,-10.153,0.0911,2,2,,IN-SILICO ONLY
+7M0U,binimetinib,amber14-all.xml,CUDA,8.6.1,24,375,9453,-39489.0951,-40165.8063,-676.7112,0.2251,0.154,-12.7987,-12.6236,0.1751,2,2,min_cofactor_dist_post=2.7859A,IN-SILICO ONLY
+7M0U,binimetinib__qm1,amber14-all.xml,CUDA,8.6.1,25,382,9452,-40386.7429,-40994.2902,-607.5473,0.1911,0.1459,-12.1631,-11.9736,0.1895,3,3,min_cofactor_dist_post=2.622A,IN-SILICO ONLY
+7M0X,binimetinib,amber14-all.xml,CUDA,8.6.1,27,409,9504,-21480.458,-22593.5111,-1113.0531,0.2247,0.2255,-8.5297,-11.5093,-2.9796,4,3,min_cofactor_dist_post=2.6642A,IN-SILICO ONLY
+7M0U,selumetinib,amber14-all.xml,CUDA,8.6.1,24,375,9453,-39688.6522,-40265.581,-576.9288,0.1945,0.1086,-12.6976,-12.6588,0.0388,2,2,min_cofactor_dist_post=2.772A,IN-SILICO ONLY
+6NZP,deucravacitinib,amber14-all.xml,CUDA,8.6.1,25,375,4142,-142251.7656,-143368.41,-1116.6445,0.2279,0.4989,-10.4767,-9.4397,1.037,6,6,,IN-SILICO ONLY
+8S99,deucravacitinib,amber14-all.xml,CUDA,8.6.1,26,394,4185,-26377.167,-27076.1177,-698.9507,0.2357,0.3782,-9.0142,-8.6843,0.3299,7,5,,IN-SILICO ONLY
+6G3C,deucravacitinib,amber14-all.xml,CUDA,8.6.1,27,440,4421,-17941.2899,-18521.9121,-580.6222,0.3336,0.1947,-8.2923,-8.3336,-0.0413,5,3,,IN-SILICO ONLY
+6VN8,deucravacitinib,amber14-all.xml,CUDA,8.6.1,24,364,4939,-28568.1241,-29152.3224,-584.1983,0.3063,0.3794,-6.7058,-6.1129,0.5929,6,7,,IN-SILICO ONLY
+6NZP,tak279,amber14-all.xml,CUDA,8.6.1,28,424,4145,-7581.166,-8433.5826,-852.4166,0.2733,0.1428,-9.2696,-9.6518,-0.3822,3,4,,IN-SILICO ONLY
