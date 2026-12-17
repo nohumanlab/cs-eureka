@@ -4,12 +4,16 @@
 >
 > **Pediatric Safety (`PED 8.4`) Notice:** For pediatric genetic indications such as Crouzon syndrome (`FGFR2` gain-of-function), `dossier-2026-06/` enforces a mandatory **Pediatric Equivalence Dose (`PED 8.4`)** selectivity and physeal-toxicity counter-screen (`FGFR2` vs `FGFR1/3/4` and off-target kinases) as a hard go/no-go gate prior to any preclinical progression.
 
-**CS-Eureka** (`v0.2.0`) is a Pure-Rust (`edition = "2024"`, `#![forbid(unsafe_code)]`) scientific discovery harness designed to prevent temporal leakage, multi-target dilution, and false-discovery inflation in rare-disease drug repurposing and structure-guided selectivity studies.
+**CS-Eureka** (`v0.2.1`) is a Pure-Rust (`edition = "2024"`, `#![forbid(unsafe_code)]`) scientific discovery harness designed to prevent temporal leakage, multi-target dilution, and false-discovery inflation in rare-disease drug repurposing and structure-guided selectivity studies.
 
 - **Dossier #2026-06:** [CS-Eureka: Anti-False-Discovery Engine for Rare-Disease Repurposing](https://nohumanlab.com/posts/2026-12-17-cs-eureka-anti-false-discovery-repurposing/)
+- **Zenodo Preprint (`v1.1`, `CC-BY-4.0`):** [10.5281/zenodo.25351869](https://doi.org/10.5281/zenodo.25351869) (Concept DOI: [10.5281/zenodo.25351868](https://doi.org/10.5281/zenodo.25351868))
+- **ChemRxiv Preprint (`V1`, In Moderation):** <https://chemrxiv.org/doc/19f2201b-ecc1-4639-88af-b849920e0d7c>
 - **Unified Preprint & Figures:** [dossier-2026-06/](dossier-2026-06/README.md) (`CS-Eureka_Unified_Preprint_v1.pdf`, vector figures, CSV tables, wet-lab kill criteria, and SHA-256 provenance)
 - **Repository:** <https://github.com/nohumanlab/cs-eureka>
+- **Author:** Chai Srithong ([ORCID 0009-0004-1491-146X](https://orcid.org/0009-0004-1491-146X), NoHuman Lab, Bangkok, Thailand)
 - **License:** [Apache-2.0](LICENSE) (see [NOTICE](NOTICE) for third-party attributions)
+- **Epistemic Hygiene Disclosure:** All results remain **IN-SILICO ONLY**; in the `p3e` prospective Track 1 cohort, `0/21` `fresh_blind_exploratory` pairs yielded a surviving novel lead at `q_BH <= 0.05` (`5/5` `CandidateNovelInSilico` leads came from `retest_from_p3d`, and `FGFR2` leads retain mandatory `PED 8.4` growth-plate counter-screen warnings).
 
 ## Five-Gate Architecture
 
@@ -58,3 +62,6 @@ cargo run -p cs-eureka-dock -- --help
 ## Citation
 
 See [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json) for machine-readable citation metadata.
+
+- **Preprint (`v1.1`, Zenodo `CC-BY-4.0`):** Chai Srithong (`0009-0004-1491-146X`, NoHuman Lab, Bangkok, Thailand), *Pre-Registered Anti-False-Discovery Drug Repurposing and 3D Structural Refinement for Mendelian Rare Diseases (CS-Eureka Track 1 & Track 2, Dossier #2026-06)*, Zenodo (2026), DOI: [10.5281/zenodo.25351869](https://doi.org/10.5281/zenodo.25351869) (Concept DOI: [10.5281/zenodo.25351868](https://doi.org/10.5281/zenodo.25351868)).
+- **ChemRxiv Submission (`V1`, In Moderation):** <https://chemrxiv.org/doc/19f2201b-ecc1-4639-88af-b849920e0d7c> (DOI pending moderation).

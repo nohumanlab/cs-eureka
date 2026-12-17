@@ -1,13 +1,15 @@
 {
   "title": "CS-Eureka: Anti-False-Discovery Engine for Orthogonal Rare-Disease Drug Repurposing and Structure-Guided Selectivity (Dossier #2026-06)",
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "publication_date": "2026-12-18",
   "upload_type": "software",
-  "description": "Pure-Rust 5-gate anti-false-discovery scientific harness, immutable hash-chained SQLite epistemic ledger (eureka.db), coupled bipartite permutation null model with exact IEEE-754 Benjamini-Hochberg FDR, and CUDA AutoDock-GPU Track 2 verification scheduler. Companion code and Dossier #2026-06 unified preprint package. IN-SILICO ONLY.",
+  "description": "Pure-Rust 5-gate anti-false-discovery scientific harness (#![forbid(unsafe_code)]), immutable hash-chained SQLite epistemic ledger (eureka.db), coupled bipartite permutation null model with exact IEEE-754 Benjamini-Hochberg FDR, and CUDA AutoDock-GPU Track 2 verification scheduler. Companion code to Dossier #2026-06 unified preprint v1.1 (Zenodo DOI 10.5281/zenodo.25351869; 0/21 fresh_blind_exploratory). IN-SILICO ONLY; pediatric PED 8.4 warnings preserved.",
   "license": "Apache-2.0",
   "creators": [
     {
-      "name": "NoHuman Lab",
-      "affiliation": "NoHuman Lab"
+      "name": "Srithong, Chai",
+      "affiliation": "NoHuman Lab, Bangkok, Thailand",
+      "orcid": "0009-0004-1491-146X"
     }
   ],
   "keywords": [
@@ -20,14 +22,34 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "10.5281/zenodo.25351869",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.25351868",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://chemrxiv.org/doc/19f2201b-ecc1-4639-88af-b849920e0d7c",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://github.com/nohumanlab/cs-eureka",
       "relation": "isSupplementTo",
-      "scheme": "url"
+      "scheme": "url",
+      "resource_type": "software"
     },
     {
       "identifier": "https://nohumanlab.com/posts/2026-12-17-cs-eureka-anti-false-discovery-repurposing/",
       "relation": "isDocumentedBy",
-      "scheme": "url"
+      "scheme": "url",
+      "resource_type": "publication-report"
     }
   ],
   "access_right": "open"
